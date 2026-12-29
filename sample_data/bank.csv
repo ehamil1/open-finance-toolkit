@@ -1,0 +1,7 @@
+reference,amount,description
+DEP-101,1250.00,Synthetic customer deposit
+PAY-102,-450.00,Synthetic vendor payment
+DEP-103,900.00,Synthetic deposit
+FEE-104,-25.00,Synthetic bank fee
+DUP-105,100.00,Synthetic duplicate A
+DUP-105,100.00,Synthetic duplicate B

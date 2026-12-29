@@ -1,0 +1,6 @@
+reference,amount,description
+DEP-101,1250.00,Synthetic customer deposit
+PAY-102,-450.00,Synthetic vendor payment
+DEP-103,875.00,Synthetic deposit discrepancy
+CHK-106,-140.00,Synthetic outstanding check
+DUP-105,200.00,Synthetic grouped posting
